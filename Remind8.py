@@ -26,11 +26,17 @@ class Supplies:
             else:
                 print(f'Invalid')
 
-supply1 = Supplies('Stapler', 'Bind papers together')
-supply1.getinfo()
+# supply1 = Supplies('Stapler', 'Bind papers together')
+# supply1.getinfo()
 
-supply2 = Supplies('Scissors', 'Cuts paper')
-supply2.getinfo()
+# supply2 = Supplies('Scissors', 'Cuts paper')
+# supply2.getinfo()
 
-supply3 = Supplies('Pencil', 'Writes words on paper')
-supply3.getinfo()
+# supply3 = Supplies('Pencil', 'Writes words on paper')
+# supply3.getinfo()
+
+tool = input('Name a tool: ')
+purpose = input('Name the purpose: ')
+
+supply = Supplies(tool, purpose)
+supply.getinfo()
