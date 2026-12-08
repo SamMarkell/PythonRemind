@@ -13,7 +13,7 @@ class City:
                         print(f'City: {self.city}\n')
                         return
                     elif MyAns == 'state':
-                        print(f'State: {self.state if self.state else 'N/A'}')
+                        print(f'State: {self.state}')
                         return
                     elif MyAns == 'the year founded':
                         print(f'Founded: {self.created_year}\n')
@@ -30,6 +30,9 @@ class City:
                 return
             else:
                 print(f'INVALID ANSWER!')
+                
+                
 
 city = City('Kimberly', 'Idaho', 1905)
 city.info()
+
